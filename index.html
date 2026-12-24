@@ -120,8 +120,10 @@
     .poster {
       display: block;
       width: 100%;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
+      height: auto;
+      max-height: 540px;
+      object-fit: contain;
+      background: #10183c;
     }
 
     .intro {
@@ -331,9 +333,6 @@
     <div class="edition-ribbon">⭐ 36 ANOS · EDIÇÃO ESPECIAL ⭐</div>
 
     <section id="waiting">
-      <div class="logo-wrap">
-        <img src="assets/logo_main.png" alt="Caio's Adventure">
-      </div>
       <div class="poster-wrap">
         <img class="poster" src="assets/caio-adventure-poster.jpg" alt="Ilustração de fantasia de Caio's Adventure">
       </div>
